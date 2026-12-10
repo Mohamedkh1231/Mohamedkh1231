@@ -41,15 +41,12 @@ I am also a technical lead and content creator at **Code Simplified**, helping m
 
 ## GitHub activity
 
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohamedkh1231&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedkh1231&layout=compact&theme=github_dark&hide_border=true" alt="Repository language statistics"/>
-</div>
+[View my contributions](https://github.com/Mohamedkh1231#contribution-graph) · [Explore my repositories](https://github.com/Mohamedkh1231?tab=repositories)
+
+---
 
 <div align="center">
 
 **Build. Learn. Iterate.**
-
-
 
 </div>
