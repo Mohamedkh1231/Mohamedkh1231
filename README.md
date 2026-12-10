@@ -1,8 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0891b2&height=220&section=header&text=Mohamed%20Khaled&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20%26%20Machine%20Learning&descAlignY=72" alt="Mohamed Khaled — AI and Machine Learning"/>
+<h1>Mohamed Khaled</h1>
+<h3>AI & Machine Learning | Computer Vision | Deep Learning</h3>
 
-**AI & Machine Learning Student · Computer Vision · Deep Learning**
+**AI & Machine Learning Student**
 
 New Mansoura University · Egypt
 
@@ -49,6 +50,6 @@ I am also a technical lead and content creator at **Code Simplified**, helping m
 
 **Build. Learn. Iterate.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0891b2&height=90&section=footer" alt=""/>
+
 
 </div>
