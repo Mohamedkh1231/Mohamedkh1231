@@ -1,101 +1,54 @@
 <div align="center">
 
-  <h1>Mohamed Khaled Ahmed El-Desouki</h1>
-  <h3>AI & Machine Learning Engineer | Computer Vision & Deep Learning Specialist</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0891b2&height=220&section=header&text=Mohamed%20Khaled&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20%26%20Machine%20Learning&descAlignY=72" alt="Mohamed Khaled — AI and Machine Learning"/>
 
-  <p>
-    📍 Mansoura, Egypt &nbsp;|&nbsp; 
-    🎓 AI & ML Student at New Mansoura University
-  </p>
+**AI & Machine Learning Student · Computer Vision · Deep Learning**
 
-  <!-- Social Links / Badges -->
-  <a href="https://linkedin.com/in/mohamed-khaled-719665243">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mohamedkhaled122223i@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+New Mansoura University · Egypt
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-khaled-719665243)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedkhaled122223i@gmail.com)
 
 </div>
 
-<br />
+## About me
 
-### 👨‍💻 About Me
+I'm an AI and Machine Learning student focused on building practical intelligent systems, from data preparation and model evaluation to interactive applications. My interests include computer vision, deep learning, recommendation systems and real-time inference.
 
-* 🔭 Currently focusing on **Computer Vision**, **Deep Learning**, and **Real-Time Edge AI Applications**.
-* 💡 Experienced in developing end-to-end ML solutions from data preprocessing to real-time deployment.
-* 🛠️ Strong foundation in Data Structures, Algorithms, Software Engineering, and Database Systems.
-* ⚡ Technical Lead & Content Creator at **Code Simplified**, dedicated to breaking down complex CS concepts.
-* 🎯 Looking for opportunities in **AI/ML Engineering**, **Computer Vision**, or **Data Science**.
+I am also a technical lead and content creator at **Code Simplified**, helping make computer science concepts more accessible.
 
----
+**Open to AI/ML engineering, computer vision and data science internships.**
 
-### 🔬 Current Research & Technical Focus
+## Featured projects
 
-- 🎯 **Real-Time Landmark Tracking & Human-Computer Interaction (HCI):** Optimizing spatial multi-landmark pipelines using OpenCV and MediaPipe for continuous low-latency inference.
-- ⚡ **Multi-Task Learning Architectures:** Designing joint deep learning heads to simultaneously optimize related tasks (e.g., age estimation and gender classification).
-- 🔐 **Privacy-Preserving Local Applications:** Building zero-knowledge, encrypted local desktop tools (AES-256) with zero remote dependency.
+| Project | What it does | Technologies |
+| :--- | :--- | :--- |
+| [LoanVision AI](https://github.com/Mohamedkh1231/LoanVision-AI) | Academic loan-risk prediction with an interactive desktop dashboard, batch inference and what-if analysis | TensorFlow, Keras, Optuna, PySide6 |
+| [Age & Gender Detection](https://github.com/Mohamedkh1231/Age-Gender-Detection-Keras) | Multi-output CNN for age estimation and gender classification with webcam inference | Keras, TensorFlow, OpenCV |
+| [Rock Paper Scissors AI](https://github.com/Mohamedkh1231/Rock-Paper-Scissors) | Interactive webcam-based gesture recognition game | CNN, OpenCV, TensorFlow |
+| [Loan Default Prediction](https://github.com/Mohamedkh1231/LoanNNProject) | Neural-network classification with validation-based threshold tuning; reported test ROC-AUC of 0.967 | Keras, scikit-learn, Optuna |
+| [Aurum Vault](https://github.com/Mohamedkh1231/Aurum-Vault) | Desktop password manager with encrypted local storage | Python, CustomTkinter |
 
----
+## Technical toolkit
 
-### 🛠️ Tech Stack & Skills
+| Area | Technologies |
+| :--- | :--- |
+| Languages | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-334155) ![SQL](https://img.shields.io/badge/SQL-475569) |
+| AI & ML | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) |
+| Computer vision | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7) ![YOLO](https://img.shields.io/badge/YOLO-334155) |
+| Data & tools | ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) |
 
-<table>
-  <tr>
-    <td width="22%"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Machine Learning & AI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-      <img src="https://img.shields.io/badge/XGBoost-111111?style=flat-square&logo=xgboost&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Computer Vision</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
-      <img src="https://img.shields.io/badge/CNNs-FF6F00?style=flat-square" />
-      <img src="https://img.shields.io/badge/Image_Preprocessing-3776AB?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="22%"><b>Data Engineering & Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🚀 Featured Projects
-
-* **[Sign Language AI Platform](#)** – Real-time computer vision platform for fingerspelling practice featuring live landmark tracking, sub-100ms corrective feedback, and interactive Streamlit UI.
-* **[Aurum Vault - Desktop Password Manager](#)** – Zero-knowledge local password manager built with Python, CustomTkinter, and AES-256 encrypted local storage.
-* **[Gender & Age Prediction](#)** – Multi-task CNN model trained on 20,000+ UTKFace images achieving 93.48% gender accuracy and real-time webcam inferencing.
-* **[Credit Risk & Loan Approval Prediction](#)** – Supervised ML classification pipeline evaluating 10,000+ profiles with 91.36% test accuracy and 0.967 ROC-AUC.
-* **[Rock-Paper-Scissors AI Gesture Recognition](#)** – Real-time CNN gesture recognition engine achieving 100% accuracy on held-out test data.
-
----
-
-### 📊 GitHub Analytics
+## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohamedkh1231&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedkh1231&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="languages graph" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohamedkh1231&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedkh1231&layout=compact&theme=github_dark&hide_border=true" alt="Repository language statistics"/>
+</div>
+
+<div align="center">
+
+**Build. Learn. Iterate.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0891b2&height=90&section=footer" alt=""/>
+
 </div>
